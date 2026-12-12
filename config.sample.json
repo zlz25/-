@@ -1,0 +1,42 @@
+{
+  "_说明": "TVBox Lite 订阅示例：sites 为点播源，lives 为直播源；真实使用时把 api/lives.url 换成你自己的。",
+  "sites": [
+    {
+      "key": "demo_json",
+      "name": "示例 JSON 源",
+      "type": 1,
+      "api": "https://example.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "one_py",
+      "name": "ONE（本地 Python）",
+      "type": 3,
+      "api": "/data/user/0/com.tvboxlite.app/files/spiders/One_修复.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": "{\"site\":\"auto\"}"
+    }
+  ],
+  "lives": [
+    {
+      "group": "央视",
+      "channels": [
+        {
+          "name": "CCTV-1",
+          "urls": [
+            "http://example.com/live/cctv1.m3u8"
+          ]
+        },
+        {
+          "name": "CCTV-2",
+          "urls": [
+            "http://example.com/live/cctv2.m3u8"
+          ]
+        }
+      ]
+    }
+  ]
+}
